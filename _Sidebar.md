@@ -1,2 +1,2 @@
 - 기사
-    - [[]]
+    - [링크](https://github.com/ChoSehee/HMD.wiki.git)
