@@ -1,2 +1,2 @@
 - 기사
-    - [링크](https://github.com/ChoSehee/HMD.wiki.git)
+    - [[알아두어야 할 10가지 증강현실 기술]]
